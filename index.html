@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rik Gorai | Developer Portfolio</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg: #050816;
+  --panel: #0d1428;
+  --blue: #00eaff;
+  --purple: #8b5cf6;
+  --white: #f4f7ff;
+  --muted: #a0abc2;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(5,8,22,.88);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid rgba(0,234,255,.12);
+  z-index: 100;
+}
+
+.logo {
+  font-family: Orbitron, sans-serif;
+  color: var(--blue);
+  font-size: 22px;
+  text-shadow: 0 0 15px var(--blue);
+}
+
+nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+nav ul a {
+  color: var(--muted);
+  transition: .3s;
+  font-size: 14px;
+}
+
+nav ul a:hover {
+  color: var(--blue);
+}
+
+section {
+  padding: 110px 9%;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  background:
+    radial-gradient(circle at 75% 45%, #12315b55, transparent 35%);
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.tag {
+  color: var(--blue);
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+h1 {
+  font-size: clamp(38px, 6vw, 70px);
+  line-height: 1.2;
+  margin: 20px 0;
+  font-family: Orbitron, sans-serif;
+}
+
+h1 span, .highlight {
+  color: var(--blue);
+  text-shadow: 0 0 20px #00eaff66;
+}
+
+.hero h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.hero p, .about p {
+  color: var(--muted);
+  line-height: 1.9;
+}
+
+.typing {
+  color: var(--blue);
+  border-right: 2px solid var(--blue);
+  padding-right: 5px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 13px 27px;
+  border: 1px solid var(--blue);
+  border-radius: 7px;
+  color: var(--blue);
+  transition: .3s;
+}
+
+.btn:hover {
+  background: var(--blue);
+  color: #050816;
+  box-shadow: 0 0 25px var(--blue);
+}
+
+.profile {
+  width: 290px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 25px;
+  border: 2px solid var(--blue);
+  box-shadow: 0 0 25px #00eaff55;
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  50% { transform: translateY(-15px); }
+}
+
+.section-title {
+  text-align: center;
+  font-family: Orbitron, sans-serif;
+  font-size: 32px;
+  margin-bottom: 50px;
+}
+
+.section-title span {
+  color: var(--blue);
+}
+
+.about {
+  background: #090f20;
+}
+
+.about-content {
+  max-width: 850px;
+  margin: auto;
+  padding: 35px;
+  background: var(--panel);
+  border: 1px solid #00eaff33;
+  border-radius: 15px;
+  box-shadow: 0 0 30px #00eaff0b;
+}
+
+.skills-grid, .projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  padding: 25px;
+  text-align: center;
+  background: var(--panel);
+  border: 1px solid #00eaff30;
+  border-radius: 12px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  border-color: var(--blue);
+  box-shadow: 0 0 22px #00eaff30;
+}
+
+.card h3 {
+  color: var(--blue);
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.contact {
+  background: #090f20;
+  text-align: center;
+}
+
+.contact p {
+  color: var(--muted);
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.socials a {
+  padding: 12px 22px;
+  border: 1px solid var(--blue);
+  border-radius: 8px;
+  transition: .3s;
+}
+
+.socials a:hover {
+  background: var(--blue);
+  color: #050816;
+  box-shadow: 0 0 20px var(--blue);
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: var(--muted);
+  border-top: 1px solid #ffffff15;
+  font-size: 13px;
+}
+
+@media(max-width: 750px) {
+  nav {
+    padding: 16px 5%;
+  }
+
+  nav ul {
+    gap: 12px;
+  }
+
+  nav ul a {
+    font-size: 11px;
+  }
+
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    justify-content: center;
+    padding-top: 140px;
+  }
+
+  .profile {
+    width: 220px;
+    height: 260px;
+  }
+
+  section {
+    padding: 85px 6%;
+  }
+}
+
+@media(max-width: 400px) {
+  nav ul {
+    gap: 8px;
+  }
+  nav ul a {
+    font-size: 10px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="#home" class="logo">RIK.DEV</a>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="hero" id="home">
+
+  <div class="hero-content">
+    <div class="tag">WELCOME TO MY DIGITAL WORLD</div>
+
+    <h1>Hi, I'm<br><span>Rik Gorai</span></h1>
+
+    <h2>I'm a <span class="typing" id="typing"></span></h2>
+
+    <p>
+      A Computer Science & Technology student passionate
+      about programming, web development and exploring
+      new technologies. I love turning ideas into reality
+      through code.
+    </p>
+
+    <a href="#about" class="btn">Explore My World ↗</a>
+  </div>
+
+  <img
+    class="profile"
+    src="https://raw.githubusercontent.com/gorairik532/gorairik532/main/profile.jpg.jpeg"
+    alt="Rik Gorai"
+  >
+
+</section>
+
+<section class="about" id="about">
+  <h2 class="section-title">About <span>Me</span></h2>
+
+  <div class="about-content">
+    <p>
+      Hello! I'm Rik Gorai, currently studying Computer
+      Science & Technology.
+
+      <br><br>
+
+      I'm interested in programming, software development
+      and designing beautiful websites. I enjoy learning
+      new things, experimenting with code and improving
+      my technical skills.
+
+      <br><br>
+
+      My journey has just begun, and I'm excited about
+      what I'll build next!
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">My <span>Skills</span></h2>
+
+  <div class="skills-grid">
+
+    <div class="card">
+      <h3>C</h3>
+      <p>Programming fundamentals</p>
+    </div>
+
+    <div class="card">
+      <h3>Python</h3>
+      <p>Programming and problem solving</p>
+    </div>
+
+    <div class="card">
+      <h3>HTML</h3>
+      <p>Web page structure</p>
+    </div>
+
+    <div class="card">
+      <h3>CSS</h3>
+      <p>Web design and styling</p>
+    </div>
+
+    <div class="card">
+      <h3>JavaScript</h3>
+      <p>Interactive web development</p>
+    </div>
+
+    <div class="card">
+      <h3>Git & GitHub</h3>
+      <p>Version control and repositories</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="about" id="projects">
+  <h2 class="section-title">My <span>Projects</span></h2>
+
+  <div class="projects-grid">
+
+    <div class="card">
+      <h3>Portfolio Website</h3>
+      <p>My personal neon-themed developer portfolio.</p>
+      <a class="btn" href="https://github.com/gorairik532/gorairik532.github.io" target="_blank">View Repository ↗</a>
+    </div>
+
+    <div class="card">
+      <h3>More Coming Soon</h3>
+      <p>I'm working towards creating more coding projects.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 class="section-title">Let's <span>Connect</span></h2>
+
+  <p>Have an idea or want to connect? Find me here.</p>
+
+  <div class="socials">
+    <a href="https://github.com/gorairik532" target="_blank">GitHub ↗</a>
+
+    <a href="https://www.instagram.com/i.t.z_rik_095/" target="_blank">Instagram ↗</a>
+
+    <a href="#" title="LinkedIn link coming soon">LinkedIn (Coming Soon)</a>
+  </div>
+</section>
+
+<footer>
+  © 2026 Rik Gorai | Designed with ❤️ and Code
+</footer>
+
+<script>
+const words = [
+  "Student 💻",
+  "Web Developer 🌐",
+  "Tech Enthusiast 🚀",
+  "Future Software Developer"
+];
+
+let wordIndex = 0;
+let charIndex = 0;
+let deleting = false;
+
+function typeEffect() {
+  const element = document.getElementById("typing");
+  const word = words[wordIndex];
+
+  element.textContent = word.substring(0, charIndex);
+
+  if (!deleting && charIndex < word.length) {
+    charIndex++;
+    setTimeout(typeEffect, 100);
+  } else if (deleting && charIndex > 0) {
+    charIndex--;
+    setTimeout(typeEffect, 50);
+  } else {
+    deleting = !deleting;
+
+    if (!deleting) {
+      wordIndex = (wordIndex + 1) % words.length;
+    }
+
+    setTimeout(typeEffect, 800);
+  }
+}
+
+typeEffect();
+</script>
+
+</body>
+</html>
