@@ -141,6 +141,21 @@ h1 span, .highlight {
   box-shadow: 0 0 25px var(--blue);
 }
 
+/* PROJECT BUTTONS */
+.project-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.project-links .btn {
+  margin-top: 10px;
+  padding: 11px 17px;
+  font-size: 12px;
+}
+
 .profile {
   width: 290px;
   height: 350px;
@@ -397,47 +412,76 @@ footer {
 
   <div class="projects-grid">
 
+    <!-- PORTFOLIO WEBSITE -->
     <div class="card">
       <h3>Portfolio Website</h3>
       <p>My personal neon-themed developer portfolio.</p>
-      <a class="btn" href="https://github.com/gorairik532/gorairik532.github.io" target="_blank">View Repository ↗</a>
+      <p><strong>Technologies:</strong> HTML | CSS | JavaScript</p>
+
+      <div class="project-links">
+        <a class="btn" href="https://github.com/gorairik532/gorairik532.github.io" target="_blank" rel="noopener noreferrer">
+          View Repository ↗
+        </a>
+      </div>
     </div>
 
+    <!-- FINOVA -->
     <div class="card">
-  <h3>Modern Calculator</h3>
-  <p>A modern responsive calculator built using HTML, CSS and JavaScript.</p>
+      <h3>Finova</h3>
+      <p>A modern personal finance tracker featuring expense management, monthly budgets, savings goals and interactive analytics.</p>
+      <p><strong>Technologies:</strong> HTML | CSS | JavaScript | Chart.js</p>
 
-  <p>
-    <strong>Technologies:</strong> HTML | CSS | JavaScript
-  </p>
+      <div class="project-links">
+        <a class="btn" href="https://finova-expense-tracker-five.vercel.app/" target="_blank" rel="noopener noreferrer">
+          Live Demo ↗
+        </a>
 
-  <a href="https://github.com/gorairik532/modern-calculator" target="_blank">
-    GitHub Repository
-  </a>
+        <a class="btn" href="https://github.com/gorairik532/finova-expense-tracker" target="_blank" rel="noopener noreferrer">
+          GitHub Source ↗
+        </a>
+      </div>
+    </div>
 
-  <br><br>
+    <!-- MODERN CALCULATOR -->
+    <div class="card">
+      <h3>Modern Calculator</h3>
+      <p>A modern responsive calculator built using HTML, CSS and JavaScript.</p>
+      <p><strong>Technologies:</strong> HTML | CSS | JavaScript</p>
 
-  <a href="https://gorairik532.github.io/modern-calculator/" target="_blank">
-    Live Demo
-  </a>
-</div>
-<div class="card">
+      <div class="project-links">
+        <a class="btn" href="https://gorairik532.github.io/modern-calculator/" target="_blank" rel="noopener noreferrer">
+          Live Demo ↗
+        </a>
+
+        <a class="btn" href="https://github.com/gorairik532/modern-calculator" target="_blank" rel="noopener noreferrer">
+          GitHub Repository ↗
+        </a>
+      </div>
+    </div>
+
+    <!-- PERSONAL EXPENSE TRACKER IN C -->
+    <div class="card">
       <h3>Personal Expense Tracker</h3>
       <p>A C-based expense management system with file handling.</p>
-      <p>
-        <strong>Technologies:</strong> C | File Handling
-      </p>
+      <p><strong>Technologies:</strong> C | File Handling</p>
 
-      <a href="https://github.com/gorairik532/personal-expense-tracker/blob/main/main.c" target="_blank">
-        View Source Code
-      </a>
+      <div class="project-links">
+        <a class="btn" href="https://github.com/gorairik532/personal-expense-tracker/blob/main/main.c" target="_blank" rel="noopener noreferrer">
+          View Source Code ↗
+        </a>
 
-      <br><br>
-
-      <a href="https://github.com/gorairik532/personal-expense-tracker" target="_blank">
-        GitHub Repository
-      </a>
+        <a class="btn" href="https://github.com/gorairik532/personal-expense-tracker" target="_blank" rel="noopener noreferrer">
+          GitHub Repository ↗
+        </a>
+      </div>
     </div>
+
+    <!-- MORE PROJECTS -->
+    <div class="card">
+      <h3>More Coming Soon</h3>
+      <p>I'm working towards creating more coding projects. Stay tuned for what's next!</p>
+    </div>
+
   </div>
 </section>
 
@@ -447,9 +491,9 @@ footer {
   <p>Have an idea or want to connect? Find me here.</p>
 
   <div class="socials">
-    <a href="https://github.com/gorairik532" target="_blank">GitHub ↗</a>
+    <a href="https://github.com/gorairik532" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
 
-    <a href="https://www.instagram.com/i.t.z_rik_095/" target="_blank">Instagram ↗</a>
+    <a href="https://www.instagram.com/i.t.z_rik_095/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
 
     <a href="#" title="LinkedIn link coming soon">LinkedIn (Coming Soon)</a>
   </div>
